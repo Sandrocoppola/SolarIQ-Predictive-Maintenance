@@ -1,0 +1,10 @@
+device_name,n_days,med_rel_yield,abs_dev_med,std_rel_yield,pass_QC
+Inverter1,144,0.98051,0.01949,0.00806,False
+Inverter10,144,1.0068,0.0068,0.01306,True
+Inverter2,144,0.98478,0.01522,0.00896,False
+Inverter3,144,0.99192,0.00808,0.01409,True
+Inverter4,144,1.00639,0.00639,0.00717,True
+Inverter6,144,0.99192,0.00808,0.00622,True
+Inverter7,144,1.00869,0.00869,0.00485,True
+Inverter8,144,1.0069,0.0069,0.00335,True
+Inverter9,144,1.00849,0.00849,0.00572,True

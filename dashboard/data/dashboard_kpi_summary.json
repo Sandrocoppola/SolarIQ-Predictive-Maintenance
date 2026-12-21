@@ -1,0 +1,108 @@
+{
+  "model_name": "M_FINAL_14f \u2014 Regressione logistica L2",
+  "peers_pre25": [
+    "Inverter10",
+    "Inverter3",
+    "Inverter4",
+    "Inverter6",
+    "Inverter7",
+    "Inverter8",
+    "Inverter9"
+  ],
+  "tracker_nominal": {
+    "lat": 41.0,
+    "lon": 16.0,
+    "gcr": 0.5,
+    "max_tilt": 55.0,
+    "I0": 950.0,
+    "diff": 0.2
+  },
+  "alpha_T_Est25": 0.4119,
+  "th_oof_youden_Estate": 0.5698,
+  "platt25_Estate": {
+    "a": 1.8869,
+    "b": -0.481
+  },
+  "features_Estate_14": [
+    "M_plat_phys",
+    "M_mid_max",
+    "log_Potential_load",
+    "sd6_max_ewma3",
+    "P_resid_adj_q10_clean",
+    "T_excess_adj_q90_clean",
+    "U_res_ewma5_adj",
+    "T_pm_lo_d1",
+    "T_exc_per_kW_clean",
+    "T_exc_d1",
+    "ramp_pm_up",
+    "kt_std_d1",
+    "I_ratio_clean_q90",
+    "TexcKW_ewma10_adj"
+  ],
+  "WF_Estate_2025": {
+    "WF_Score": 0.839,
+    "WF_Mac": 0.8653,
+    "WF_Pol": 0.8128,
+    "WF_Min": 0.751,
+    "SignStab": 0.8857
+  },
+  "Test_Estate_2026_retrosp": [
+    {
+      "Split": "3. Test (Estate 2026 retrosp., n=86, pos=18)",
+      "Modalita": "Raw @0.50",
+      "th": 0.5,
+      "AP": 0.7134097419201783,
+      "AP_std": 0.8860430061016533,
+      "ROC_AUC": 0.8823529411764706,
+      "Brier": 0.14459012994072015,
+      "Prec": 0.5172413793103449,
+      "Rec": 0.8333333333333334,
+      "F1": 0.6382978723404256,
+      "TP": 15,
+      "FP": 14,
+      "FN": 3,
+      "TN": 54,
+      "EpRec": 0.9302325581395349,
+      "New2h": 0.85,
+      "Lead_h": 12.722916666666666
+    },
+    {
+      "Split": "3. Test (Estate 2026 retrosp., n=86, pos=18)",
+      "Modalita": "Raw @OOF_YJ (0.570)",
+      "th": 0.5697544993756813,
+      "AP": 0.7134097419201783,
+      "AP_std": 0.8860430061016533,
+      "ROC_AUC": 0.8823529411764706,
+      "Brier": 0.14459012994072015,
+      "Prec": 0.6521739130434783,
+      "Rec": 0.8333333333333334,
+      "F1": 0.7317073170731707,
+      "TP": 15,
+      "FP": 8,
+      "FN": 3,
+      "TN": 60,
+      "EpRec": 0.9302325581395349,
+      "New2h": 0.85,
+      "Lead_h": 12.722916666666666
+    },
+    {
+      "Split": "3. Test (Estate 2026 retrosp., n=86, pos=18)",
+      "Modalita": "Platt25 @0.50",
+      "th": 0.5,
+      "AP": 0.7134097419201783,
+      "AP_std": 0.8860430061016533,
+      "ROC_AUC": 0.8823529411764706,
+      "Brier": 0.11109703935537459,
+      "Prec": 0.6521739130434783,
+      "Rec": 0.8333333333333334,
+      "F1": 0.7317073170731707,
+      "TP": 15,
+      "FP": 8,
+      "FN": 3,
+      "TN": 60,
+      "EpRec": 0.9302325581395349,
+      "New2h": 0.85,
+      "Lead_h": 12.722916666666666
+    }
+  ]
+}

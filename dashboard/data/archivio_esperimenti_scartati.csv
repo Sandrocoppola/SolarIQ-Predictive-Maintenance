@@ -1,0 +1,8 @@
+Elemento,Decisione
+Calendario puro,Non incluso nella configurazione principale; preferiamo grandezze fisiche.
+Riferimento della tensione,Usiamo una media esponenziale storica per descrivere variazioni del regime.
+Selezione dei pari,Controllo di qualità sul passato e stress test ALL9.
+Geometria solare,Parametri nominali per il riferimento operativo; confronto geometrico descrittivo sul 2025.
+Coefficiente elettrotermico,Stimato nel training di ciascun fold.
+"17, 14 e 13 feature",Confronto storico documentato; configurazione principale a 14 feature.
+Interpolazione,Esclusa dalla pipeline principale per preservare le etichette osservate.

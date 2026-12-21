@@ -1,0 +1,3 @@
+Cutoff,Preprocess_Rad_Flag_OK,Peers_Identici,alpha_T,alpha_T_diff,Features_Tested,Max_Abs_Diff,Esito
+2025-07-01,True,True,0.842096,0.0,14,0.0,PASS
+2026-06-16,True,True,0.411878,0.0,14,0.0,PASS

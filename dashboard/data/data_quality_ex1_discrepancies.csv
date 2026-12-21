@@ -1,0 +1,13 @@
+Cov_100,Gruppo,Fascia_scarto,Conteggio,Quota
+False,Copertura <100%,"0–0,5 kWh",0,0.0
+False,Copertura <100%,"0,5–1,5 kWh",59,0.23694779116465864
+False,Copertura <100%,"1,5–2,5 kWh",133,0.5341365461847389
+False,Copertura <100%,"2,5–4,0 kWh",21,0.08433734939759036
+False,Copertura <100%,"4,0–10 kWh",7,0.028112449799196786
+False,Copertura <100%,>10 kWh,29,0.11646586345381527
+True,Copertura 100%,"0–0,5 kWh",0,0.0
+True,Copertura 100%,"0,5–1,5 kWh",168,0.027718198317109387
+True,Copertura 100%,"1,5–2,5 kWh",4607,0.7601055931364461
+True,Copertura 100%,"2,5–4,0 kWh",1286,0.21217620854644448
+True,Copertura 100%,"4,0–10 kWh",0,0.0
+True,Copertura 100%,>10 kWh,0,0.0

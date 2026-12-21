@@ -1,0 +1,9 @@
+bit,timestamp_attivi,simultanei_ge2_inv,eventi_rete_ge5_inv
+bit_1,53,15,10
+bit_16,36,21,1
+bit_128,1444,14,5
+bit_256,78,54,48
+bit_512,154,132,132
+bit_1024,6,4,3
+bit_2048,101,95,73
+bit_32768,215,115,53
